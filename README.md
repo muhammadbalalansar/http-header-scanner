@@ -48,7 +48,7 @@
 | `Permissions-Policy` | low | Compromised third-party scripts abusing camera/mic/etc. |
 
 Every header maps to a real attack class with a real history. The [`01-CONCEPTS.md`](learn/01-CONCEPTS.md) module walks through each one with concrete attack examples.
-
+             
 ## Quick Start
 
 ```bash
