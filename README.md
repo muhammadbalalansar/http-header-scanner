@@ -144,7 +144,7 @@ No compilers, no system libraries. The project is one Python file plus tests.
 
 This project includes step-by-step learning materials covering security theory, architecture, and implementation, written for someone who has never touched Python before.
 
-| Module | Topic |
+| Module | Topic |      
 |--------|-------|
 | [00 - Overview](learn/00-OVERVIEW.md) | Quick start, prerequisites, expected output, common first-run problems |
 | [01 - Concepts](learn/01-CONCEPTS.md) | What HTTP is, what a header is, each security header with the real attack it stops (SSL stripping, clickjacking, MIME sniffing, XSS, referer leakage) |
