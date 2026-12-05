@@ -62,7 +62,7 @@ just run -- https://example.com
 >
 > Install: `curl -sSf https://just.systems/install.sh | bash -s -- --to ~/.local/bin`
 
-## Demo URLs
+## Demo URLs      
 
 Try these, each demonstrates a different grading path:
 
