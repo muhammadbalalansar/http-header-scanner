@@ -37,7 +37,7 @@
 - Returns meaningful exit codes: `0` for A/B, `1` for C/D, `2` for F or network error, useful in CI pipelines
 
 ## The Headers It Grades:
-
+     
 | Header | Severity | What it stops |
 |---|---|---|
 | `Strict-Transport-Security` | high | SSL stripping on coffee-shop wifi |
