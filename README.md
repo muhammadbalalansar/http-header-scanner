@@ -51,7 +51,7 @@ Every header maps to a real attack class with a real history. The [`01-CONCEPTS.
              
 ## Quick Start
 
-```bash
+```bash   
 ./install.sh
 just run -- https://example.com
 # Grade: B, Score: 85 / 100  (example.com is missing CSP and Permissions-Policy)
